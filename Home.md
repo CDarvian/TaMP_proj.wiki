@@ -45,8 +45,11 @@
 
 ---
 
-### Диаграмма классов:
-![UML diagram](https://github.com/CDarvian/TaMP_proj/blob/docs/UML.png?raw=true)
+### Диаграмма классов для сервера:
+![UML-Server diagram](https://github.com/CDarvian/TaMP_proj/blob/docs/UML.png?raw=true)
+
+### Диаграмма классов для клиента:
+![UML-Client diagram](https://github.com/CDarvian/TaMP_proj/blob/3e1438198a39e1a252cddf79e5199668f42d4342/UML_Client.jpg)
 
 ### Use-case диаграмма:
 ![Use-case diagram](https://github.com/CDarvian/TaMP_proj/blob/docs/UseCase.png?raw=true)
